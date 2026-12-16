@@ -15,3 +15,7 @@ Open index.html or use `python -m http.server 8000`. No information is sent or s
 
 ## Scope
 This example illustrates techniques relevant to accessibility; it is not an audited WCAG-conformant product. Browser, screen reader, and contrast testing remain pending. AI-assisted portfolio demonstration. To deploy, enable GitHub Pages from main / root.
+
+## Automated checks
+
+Run `node --test tests.mjs` with Node.js 20 or newer. The suite checks source structure, JavaScript syntax, and selected logic or mocked interactions. The assertions were verified against the committed source in a JavaScript harness; the Node CLI and real-browser checks have not been run here. These are not end-to-end tests.
